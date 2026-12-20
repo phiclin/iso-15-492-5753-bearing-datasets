@@ -1,0 +1,10 @@
+{
+  "standard": "ISO 5753-1",
+  "unit": "micrometers",
+  "single_row_deep_groove_ball_bearings": [
+    { "bore_over_mm": 10, "bore_incl_mm": 18, "C2": [0, 9], "CN": [3, 18], "C3": [11, 25], "C4": [18, 33] },
+    { "bore_over_mm": 18, "bore_incl_mm": 24, "C2": [0, 10], "CN": [5, 20], "C3": [13, 28], "C4": [20, 36] },
+    { "bore_over_mm": 24, "bore_incl_mm": 30, "C2": [1, 11], "CN": [5, 20], "C3": [13, 28], "C4": [23, 41] },
+    { "bore_over_mm": 30, "bore_incl_mm": 40, "C2": [1, 11], "CN": [6, 20], "C3": [15, 33], "C4": [28, 46] }
+  ]
+}
